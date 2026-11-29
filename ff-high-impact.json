@@ -1,23 +1,39 @@
 {
  "version": 1,
- "generated_at": "2026-11-29T01:54:01Z",
+ "generated_at": "2026-11-29T09:56:21Z",
  "source": "forexfactory-ff_calendar_thisweek",
  "events": [
   {
-   "title": "Core PCE Price Index m/m",
-   "country": "USD",
-   "date": "2026-11-25T08:30:00-05:00",
+   "title": "BOJ Gov Ueda Speaks",
+   "country": "JPY",
+   "date": "2026-11-29T20:05:00-05:00",
    "impact": "High",
-   "forecast": "0.3%",
-   "previous": "0.3%"
+   "forecast": "",
+   "previous": ""
   },
   {
-   "title": "Prelim GDP q/q",
+   "title": "Average Hourly Earnings m/m",
    "country": "USD",
-   "date": "2026-11-25T08:30:00-05:00",
+   "date": "2026-12-04T08:30:00-05:00",
    "impact": "High",
-   "forecast": "3.5%",
-   "previous": "3.4%"
+   "forecast": "0.3%",
+   "previous": "0.4%"
+  },
+  {
+   "title": "Non-Farm Employment Change",
+   "country": "USD",
+   "date": "2026-12-04T08:30:00-05:00",
+   "impact": "High",
+   "forecast": "92K",
+   "previous": "165K"
+  },
+  {
+   "title": "Unemployment Rate",
+   "country": "USD",
+   "date": "2026-12-04T08:30:00-05:00",
+   "impact": "High",
+   "forecast": "4.1%",
+   "previous": "4.1%"
   }
  ]
 }
