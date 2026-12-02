@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-01T14:48:36Z",
+ "generated_at": "2026-12-02T12:56:05Z",
  "source": "forexfactory-ff_calendar_thisweek",
  "events": [
   {
@@ -24,7 +24,7 @@
    "country": "USD",
    "date": "2026-12-04T08:30:00-05:00",
    "impact": "High",
-   "forecast": "94K",
+   "forecast": "92K",
    "previous": "165K"
   },
   {
